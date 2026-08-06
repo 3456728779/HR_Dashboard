@@ -149,13 +149,13 @@ HR-Analytics-Dashboard/
 
 ### HR Summary Dashboard
 
-![HR Summary](![HR-Summary](https://github.com/user-attachments/assets/c12e2fbf-0146-4233-aa79-ed4566bd904c)
-)
+![HR-Summary](https://github.com/user-attachments/assets/c12e2fbf-0146-4233-aa79-ed4566bd904c)
+
 
 ### HR Details Dashboard
 
-![HR Details](![HR-Details](https://github.com/user-attachments/assets/d23b2f24-9915-41f8-8695-ab2557a0586b)
-)
+![HR-Details](https://github.com/user-attachments/assets/d23b2f24-9915-41f8-8695-ab2557a0586b)
+
 
 ---
 
